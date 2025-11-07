@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-rat-node",
+  "name": "@iflow-mcp/retrieval-augmented-thinking",
   "version": "0.1.0",
   "description": "Retrieval Augmented Thinking MCP Server - Node.js implementation",
   "main": "index.js",
